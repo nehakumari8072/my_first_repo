@@ -7,6 +7,6 @@
 ## How to Run
 ```bash
 git clone <repo-url>
-cd cse103-lab-LAB3
+cd my_first_repo
 python3 src/main.py
 ```
